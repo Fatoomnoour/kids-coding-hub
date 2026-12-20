@@ -8,7 +8,7 @@
     ·
     <a href="https://www.kidscodinghub.it.com/">Blog</a>
     ·
-    <a href="https://www.youtube.com/@fatmanour1512">YouTube</a>
+    <a href="https://www.youtube.com/@KidsCodingHub_KCH">YouTube</a>
     ·
     <a href="https://www.linkedin.com/in/fatma-nour-ai-trainer">Founder</a>
   </p>
@@ -117,7 +117,7 @@ The deployment workflow reads these repository variables automatically. Never co
 - [GitHub](https://github.com/Fatoomnoour)
 - [Instagram](https://www.instagram.com/fatma_nour1512/)
 - [Facebook](https://www.facebook.com/share/1H1iMvRMwR/)
-- [YouTube](https://www.youtube.com/@fatmanour1512)
+- [YouTube](https://www.youtube.com/@KidsCodingHub_KCH)
 
 ---
 

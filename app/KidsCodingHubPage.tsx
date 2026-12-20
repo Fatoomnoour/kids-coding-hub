@@ -13,7 +13,7 @@ const SOCIAL = {
   facebook: "https://www.facebook.com/share/1H1iMvRMwR/",
   instagram: "https://www.instagram.com/fatma_nour1512/",
   github: "https://github.com/Fatoomnoour",
-  youtube: "https://www.youtube.com/@fatmanour1512",
+  youtube: "https://www.youtube.com/@KidsCodingHub_KCH",
   blog: "https://www.kidscodinghub.it.com/",
 };
 
@@ -820,7 +820,7 @@ export default function KidsCodingHubPage({ language }: { language: Language }) 
           </div>
           <div className="content-grid">
             <div className="video-column">
-              <div className="content-channel"><Logo /><div><span>YouTube</span><b>@fatmanour1512</b></div><ExternalLink href={SOCIAL.youtube}>{ar ? "زيارة القناة" : "Visit channel"}<ArrowIcon /></ExternalLink></div>
+              <div className="content-channel"><Logo /><div><span>YouTube</span><b>@KidsCodingHub_KCH</b></div><ExternalLink href={SOCIAL.youtube}>{ar ? "زيارة القناة" : "Visit channel"}<ArrowIcon /></ExternalLink></div>
               {videos.map((video) => <ExternalLink className="video-card" href={`https://www.youtube.com/watch?v=${video.id}`} key={video.id}><div className="video-thumb"><img src={video.image} alt="" width="480" height="270" loading="lazy" decoding="async" /><span>▶</span></div><div><small>{ar ? video.tagAr : video.tagEn}</small><h3>{ar ? video.titleAr : video.titleEn}</h3></div></ExternalLink>)}
             </div>
             <div className="blog-column">
