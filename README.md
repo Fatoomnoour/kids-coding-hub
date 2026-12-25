@@ -6,7 +6,7 @@
   <p>
     <a href="https://fatoomnoour.github.io/kids-coding-hub/"><strong>Live website</strong></a>
     ·
-    <a href="https://www.kidscodinghub.it.com/">Blog</a>
+    <a href="https://kidscodinghub.blogspot.com/">Blog</a>
     ·
     <a href="https://www.youtube.com/@KidsCodingHub_KCH">YouTube</a>
     ·

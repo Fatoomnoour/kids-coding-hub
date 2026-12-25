@@ -14,7 +14,7 @@ const SOCIAL = {
   instagram: "https://www.instagram.com/fatma_nour1512/",
   github: "https://github.com/Fatoomnoour",
   youtube: "https://www.youtube.com/@KidsCodingHub_KCH",
-  blog: "https://www.kidscodinghub.it.com/",
+  blog: "https://kidscodinghub.blogspot.com/",
 };
 
 const WHATSAPP_NUMBER = "201097430973";
