@@ -84,12 +84,9 @@ Open `http://localhost:3000`.
 
 ## Deploy to GitHub Pages
 
-1. Create a public repository named `kids-coding-hub` under `Fatoomnoour`.
-2. Push this project to the repository.
-3. In GitHub, open **Settings → Pages → Build and deployment** and select **GitHub Actions**.
-4. Open the **Actions** tab and run **Deploy Kids Coding Hub to GitHub Pages** if the first run happened before Pages was enabled.
+Every push to `main` builds the site and publishes it. In a fork, first open **Settings → Pages → Build and deployment** and select **GitHub Actions**.
 
-The workflow reads GitHub's real Pages base URL and base path, builds a static export, and deploys the `out` directory. The expected project URL is:
+The workflow reads GitHub's real Pages base URL and base path, builds a static export, and deploys the `out` directory. The live site is at:
 
 ```text
 https://fatoomnoour.github.io/kids-coding-hub/
